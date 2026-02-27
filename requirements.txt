@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+feedparser
+requests
+trafilatura
+SQLAlchemy
+psycopg[binary]
+pgvector
+APScheduler
+openai
+tenacity
